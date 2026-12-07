@@ -1,853 +1,0 @@
-=== [10:39:35] memoria do sistema
-               total        used        free      shared  buff/cache   available
-Mem:            12Gi       1.2Gi        10Gi        21Mi       1.5Gi        11Gi
-Swap:             0B          0B          0B
-2
-    -> código 0
-=== [10:39:35] reduzir o mapa
-tamanho do mapa (MB): 1468
-mapa reduzido: 81 chaves, 2 MB
-    -> código 0
-=== [10:40:17] avaliacao lidar_5
-Evaluation output directory: /content/AsyncBEV/outputs/eval/lidar_5_mini
-load checkpoint from local path: checkpoints/AsyncBEV/cmt_asyncbev_lidar_epoch12.pth
-[                                                  ] 0/81, elapsed: 0s, ETA:[                                  ] 1/81, 0.3 task/s, elapsed: 4s, ETA:   287s[                                  ] 2/81, 0.3 task/s, elapsed: 6s, ETA:   236s[>                                 ] 3/81, 0.4 task/s, elapsed: 8s, ETA:   211s[>                                ] 4/81, 0.4 task/s, elapsed: 10s, ETA:   194s[>>                               ] 5/81, 0.4 task/s, elapsed: 12s, ETA:   181s[>>                               ] 6/81, 0.4 task/s, elapsed: 14s, ETA:   172s[>>                               ] 7/81, 0.4 task/s, elapsed: 16s, ETA:   166s[>>>                              ] 8/81, 0.5 task/s, elapsed: 18s, ETA:   160s[>>>                              ] 9/81, 0.5 task/s, elapsed: 20s, ETA:   157s[>>>                             ] 10/81, 0.5 task/s, elapsed: 22s, ETA:   154s[>>>>                            ] 11/81, 0.5 task/s, elapsed: 24s, ETA:   150s[>>>>                            ] 12/81, 0.5 task/s, elapsed: 25s, ETA:   146s[>>>>>                           ] 13/81, 0.5 task/s, elapsed: 27s, ETA:   143s[>>>>>                           ] 14/81, 0.5 task/s, elapsed: 29s, ETA:   140s[>>>>>                           ] 15/81, 0.5 task/s, elapsed: 31s, ETA:   137s[>>>>>>                          ] 16/81, 0.5 task/s, elapsed: 33s, ETA:   134s[>>>>>>                          ] 17/81, 0.5 task/s, elapsed: 35s, ETA:   132s[>>>>>>>                         ] 18/81, 0.5 task/s, elapsed: 37s, ETA:   129s[>>>>>>>                         ] 19/81, 0.5 task/s, elapsed: 39s, ETA:   127s[>>>>>>>                         ] 20/81, 0.5 task/s, elapsed: 41s, ETA:   124s[>>>>>>>>                        ] 21/81, 0.5 task/s, elapsed: 43s, ETA:   122s[>>>>>>>>                        ] 22/81, 0.5 task/s, elapsed: 44s, ETA:   119s[>>>>>>>>>                       ] 23/81, 0.5 task/s, elapsed: 46s, ETA:   117s[>>>>>>>>>                       ] 24/81, 0.5 task/s, elapsed: 48s, ETA:   115s[>>>>>>>>>                       ] 25/81, 0.5 task/s, elapsed: 51s, ETA:   113s[>>>>>>>>>>                      ] 26/81, 0.5 task/s, elapsed: 52s, ETA:   111s[>>>>>>>>>>                      ] 27/81, 0.5 task/s, elapsed: 54s, ETA:   109s[>>>>>>>>>>>                     ] 28/81, 0.5 task/s, elapsed: 56s, ETA:   106s[>>>>>>>>>>>                     ] 29/81, 0.5 task/s, elapsed: 58s, ETA:   104s[>>>>>>>>>>>                     ] 30/81, 0.5 task/s, elapsed: 60s, ETA:   102s[>>>>>>>>>>>>                    ] 31/81, 0.5 task/s, elapsed: 62s, ETA:   100s[>>>>>>>>>>>>                    ] 32/81, 0.5 task/s, elapsed: 64s, ETA:    98s[>>>>>>>>>>>>>                   ] 33/81, 0.5 task/s, elapsed: 66s, ETA:    96s[>>>>>>>>>>>>>                   ] 34/81, 0.5 task/s, elapsed: 68s, ETA:    94s[>>>>>>>>>>>>>                   ] 35/81, 0.5 task/s, elapsed: 70s, ETA:    92s[>>>>>>>>>>>>>>                  ] 36/81, 0.5 task/s, elapsed: 72s, ETA:    90s[>>>>>>>>>>>>>>                  ] 37/81, 0.5 task/s, elapsed: 74s, ETA:    88s[>>>>>>>>>>>>>>>                 ] 38/81, 0.5 task/s, elapsed: 76s, ETA:    86s[>>>>>>>>>>>>>>>                 ] 39/81, 0.5 task/s, elapsed: 78s, ETA:    84s[>>>>>>>>>>>>>>>                 ] 40/81, 0.5 task/s, elapsed: 80s, ETA:    82s[>>>>>>>>>>>>>>>>                ] 41/81, 0.5 task/s, elapsed: 82s, ETA:    80s[>>>>>>>>>>>>>>>>                ] 42/81, 0.5 task/s, elapsed: 84s, ETA:    78s[>>>>>>>>>>>>>>>>                ] 43/81, 0.5 task/s, elapsed: 86s, ETA:    76s[>>>>>>>>>>>>>>>>>               ] 44/81, 0.5 task/s, elapsed: 88s, ETA:    74s[>>>>>>>>>>>>>>>>>               ] 45/81, 0.5 task/s, elapsed: 89s, ETA:    72s[>>>>>>>>>>>>>>>>>>              ] 46/81, 0.5 task/s, elapsed: 92s, ETA:    70s[>>>>>>>>>>>>>>>>>>              ] 47/81, 0.5 task/s, elapsed: 94s, ETA:    68s[>>>>>>>>>>>>>>>>>>              ] 48/81, 0.5 task/s, elapsed: 96s, ETA:    66s[>>>>>>>>>>>>>>>>>>>             ] 49/81, 0.5 task/s, elapsed: 98s, ETA:    64s[>>>>>>>>>>>>>>>>>>>             ] 50/81, 0.5 task/s, elapsed: 99s, ETA:    62s[>>>>>>>>>>>>>>>>>>>            ] 51/81, 0.5 task/s, elapsed: 101s, ETA:    60s[>>>>>>>>>>>>>>>>>>>            ] 52/81, 0.5 task/s, elapsed: 103s, ETA:    58s[>>>>>>>>>>>>>>>>>>>>           ] 53/81, 0.5 task/s, elapsed: 106s, ETA:    56s[>>>>>>>>>>>>>>>>>>>>           ] 54/81, 0.5 task/s, elapsed: 108s, ETA:    54s[>>>>>>>>>>>>>>>>>>>>>          ] 55/81, 0.5 task/s, elapsed: 110s, ETA:    52s[>>>>>>>>>>>>>>>>>>>>>          ] 56/81, 0.5 task/s, elapsed: 112s, ETA:    50s[>>>>>>>>>>>>>>>>>>>>>          ] 57/81, 0.5 task/s, elapsed: 113s, ETA:    48s[>>>>>>>>>>>>>>>>>>>>>>         ] 58/81, 0.5 task/s, elapsed: 115s, ETA:    46s[>>>>>>>>>>>>>>>>>>>>>>         ] 59/81, 0.5 task/s, elapsed: 117s, ETA:    44s[>>>>>>>>>>>>>>>>>>>>>>         ] 60/81, 0.5 task/s, elapsed: 120s, ETA:    42s[>>>>>>>>>>>>>>>>>>>>>>>        ] 61/81, 0.5 task/s, elapsed: 122s, ETA:    40s[>>>>>>>>>>>>>>>>>>>>>>>        ] 62/81, 0.5 task/s, elapsed: 124s, ETA:    38s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 63/81, 0.5 task/s, elapsed: 126s, ETA:    36s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 64/81, 0.5 task/s, elapsed: 128s, ETA:    34s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 65/81, 0.5 task/s, elapsed: 130s, ETA:    32s[>>>>>>>>>>>>>>>>>>>>>>>>>      ] 66/81, 0.5 task/s, elapsed: 132s, ETA:    30s[>>>>>>>>>>>>>>>>>>>>>>>>>      ] 67/81, 0.5 task/s, elapsed: 134s, ETA:    28s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 68/81, 0.5 task/s, elapsed: 136s, ETA:    26s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 69/81, 0.5 task/s, elapsed: 138s, ETA:    24s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 70/81, 0.5 task/s, elapsed: 140s, ETA:    22s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 71/81, 0.5 task/s, elapsed: 142s, ETA:    20s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 72/81, 0.5 task/s, elapsed: 144s, ETA:    18s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 73/81, 0.5 task/s, elapsed: 146s, ETA:    16s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 74/81, 0.5 task/s, elapsed: 148s, ETA:    14s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 75/81, 0.5 task/s, elapsed: 150s, ETA:    12s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 76/81, 0.5 task/s, elapsed: 152s, ETA:    10s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 77/81, 0.5 task/s, elapsed: 155s, ETA:     8s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 0.5 task/s, elapsed: 157s, ETA:     6s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 79/81, 0.5 task/s, elapsed: 159s, ETA:     4s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 0.5 task/s, elapsed: 161s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 0.5 task/s, elapsed: 163s, ETA:     0s
-Formating bboxes of pts_bbox
-Start to convert detection format...
-[                                                  ] 0/81, elapsed: 0s, ETA:[                                 ] 1/81, 13.7 task/s, elapsed: 0s, ETA:     6s[                                 ] 2/81, 12.7 task/s, elapsed: 0s, ETA:     6s[>                                ] 3/81, 12.5 task/s, elapsed: 0s, ETA:     6s[>                                ] 4/81, 12.8 task/s, elapsed: 0s, ETA:     6s[>>                               ] 5/81, 12.9 task/s, elapsed: 0s, ETA:     6s[>>                               ] 6/81, 12.9 task/s, elapsed: 0s, ETA:     6s[>>                               ] 7/81, 12.6 task/s, elapsed: 1s, ETA:     6s[>>>                              ] 8/81, 12.6 task/s, elapsed: 1s, ETA:     6s[>>>                              ] 9/81, 12.7 task/s, elapsed: 1s, ETA:     6s[>>>                             ] 10/81, 12.5 task/s, elapsed: 1s, ETA:     6s[>>>>                            ] 11/81, 12.5 task/s, elapsed: 1s, ETA:     6s[>>>>                            ] 12/81, 12.6 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 13/81, 12.7 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 14/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 15/81, 12.9 task/s, elapsed: 1s, ETA:     5s[>>>>>>                          ] 16/81, 12.9 task/s, elapsed: 1s, ETA:     5s[>>>>>>                          ] 17/81, 12.9 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 18/81, 13.0 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 19/81, 13.0 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 20/81, 13.1 task/s, elapsed: 2s, ETA:     5s[>>>>>>>>                        ] 21/81, 13.0 task/s, elapsed: 2s, ETA:     5s[>>>>>>>>                        ] 22/81, 13.0 task/s, elapsed: 2s, ETA:     5s[>>>>>>>>>                       ] 23/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 24/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 25/81, 13.0 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>                      ] 26/81, 13.0 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>                      ] 27/81, 13.0 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 28/81, 13.0 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 29/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 30/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>                    ] 31/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>                    ] 32/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>>                   ] 33/81, 13.1 task/s, elapsed: 3s, ETA:     4s[>>>>>>>>>>>>>                   ] 34/81, 13.1 task/s, elapsed: 3s, ETA:     4s[>>>>>>>>>>>>>                   ] 35/81, 13.0 task/s, elapsed: 3s, ETA:     4s[>>>>>>>>>>>>>>                  ] 36/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>                  ] 37/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 38/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 39/81, 12.8 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 40/81, 12.7 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 41/81, 12.6 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 42/81, 12.5 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 43/81, 12.5 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>>               ] 44/81, 12.5 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>               ] 45/81, 12.5 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>              ] 46/81, 12.6 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>              ] 47/81, 12.7 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>              ] 48/81, 12.8 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>>             ] 49/81, 12.9 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>             ] 50/81, 12.9 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 51/81, 13.0 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 52/81, 13.1 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 53/81, 13.2 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>           ] 54/81, 13.3 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>           ] 55/81, 13.3 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 56/81, 13.4 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 57/81, 13.4 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 58/81, 13.5 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>         ] 59/81, 13.6 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>         ] 60/81, 13.7 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 61/81, 13.8 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 62/81, 13.3 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 63/81, 13.4 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>       ] 64/81, 13.4 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>       ] 65/81, 13.5 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 66/81, 13.6 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 67/81, 13.7 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 68/81, 13.7 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 69/81, 13.8 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 70/81, 13.9 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 71/81, 13.9 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 72/81, 14.0 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 73/81, 14.0 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 74/81, 14.1 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 75/81, 14.1 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 76/81, 14.2 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 77/81, 14.3 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 14.3 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 79/81, 14.4 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 14.5 task/s, elapsed: 6s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 14.5 task/s, elapsed: 6s, ETA:     0s/usr/local/envs/asyncbev/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
-  warnings.warn(
-/usr/local/envs/asyncbev/lib/python3.8/site-packages/torch/nn/functional.py:780: UserWarning: Note that order of the arguments: ceil_mode and return_indices will changeto match the args list in nn.MaxPool2d in a future release.
-  warnings.warn("Note that order of the arguments: ceil_mode and return_indices will change"
-/usr/local/envs/asyncbev/lib/python3.8/site-packages/torch/functional.py:568: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2228.)
-  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/models/dense_heads/cmt_head.py:53: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
-  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
-  bbox_index = indexs // self.num_classes
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:77: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
-  self.post_center_range = torch.tensor(
-
-Results writes to outputs/eval/lidar_5_mini/results/pts_bbox/results_nusc.json
-Evaluating bboxes of pts_bbox
-======
-Loading NuScenes tables for version v1.0-mini...
-23 category,
-8 attribute,
-4 visibility,
-911 instance,
-12 sensor,
-120 calibrated_sensor,
-31206 ego_pose,
-8 log,
-10 scene,
-404 sample,
-31206 sample_data,
-18538 sample_annotation,
-4 map,
-Done loading in 0.673 seconds.
-======
-Reverse indexing ...
-Done reverse indexing in 0.1 seconds.
-======
-Initializing nuScenes detection evaluation
-Loaded results from outputs/eval/lidar_5_mini/results/pts_bbox/results_nusc.json. Found detections for 81 samples.
-Loading annotations for mini_val split from nuScenes version: v1.0-mini
-  0%|          | 0/81 [00:00<?, ?it/s] 46%|████▌     | 37/81 [00:00<00:00, 364.65it/s] 91%|█████████▏| 74/81 [00:00<00:00, 325.74it/s]100%|██████████| 81/81 [00:00<00:00, 336.49it/s]Loaded ground truth annotations for 81 samples.
-Loaded dynamic annotations for 81 samples.
-Loaded static annotations for 81 samples.
-Filtering predictions
-=> Original number of boxes: 18450
-=> After distance based filtering: 18445
-=> After LIDAR and RADAR points based filtering: 18445
-=> After bike rack filtering: 18348
-
-Filtering dynamic predictions
-=> Original number of boxes: 3042
-=> After distance based filtering: 3041
-=> After LIDAR and RADAR points based filtering: 3041
-=> After bike rack filtering: 3041
-
-Filtering static predictions
-=> Original number of boxes: 15408
-=> After distance based filtering: 15404
-=> After LIDAR and RADAR points based filtering: 15404
-=> After bike rack filtering: 15307
-
-Filtering all ground truth annotations.
-=> Original number of boxes: 4441
-=> After distance based filtering: 3785
-=> After LIDAR and RADAR points based filtering: 3393
-=> After bike rack filtering: 3393
-
-Filtering dynamic ground truth boxes
-=> Original number of boxes: 1335
-=> After distance based filtering: 1033
-=> After LIDAR and RADAR points based filtering: 975
-=> After bike rack filtering: 975
-
-Filtering static ground truth boxes
-=> Original number of boxes: 3106
-=> After distance based filtering: 2752
-=> After LIDAR and RADAR points based filtering: 2418
-=> After bike rack filtering: 2418
-
-Accumulating metric data...
-Calculating metrics...
-Accumulating metric data...
-Calculating metrics...
-Accumulating metric data...
-Calculating metrics...
-####################
-Evaluation of All objects:
-Saving metrics to: outputs/eval/lidar_5_mini/results/pts_bbox
-mAP: 0.5865
-mATE: 0.4403
-mASE: 0.4519
-mAOE: 0.4610
-mAVE: 0.4170
-mAAE: 0.3204
-NDS: 0.5842
-Eval time: 3.3s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.879 | 0.193 | 0.149 | 0.075 | 0.108 | 0.075 |
-|        truck         | 0.872 | 0.171 | 0.131 | 0.028 | 0.071 | 0.020 |
-|         bus          | 0.992 | 0.260 | 0.129 | 0.038 | 0.718 | 0.341 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.900 | 0.188 | 0.238 | 0.253 | 0.175 | 0.127 |
-|      motorcycle      | 0.801 | 0.254 | 0.287 | 0.579 | 0.055 | 0.000 |
-|       bicycle        | 0.593 | 0.250 | 0.231 | 0.176 | 0.209 | 0.000 |
-|     traffic_cone     | 0.828 | 0.086 | 0.353 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-Evaluation of Dynamic objects:
-Saving metrics to: outputs/eval/lidar_5_mini/results/pts_bbox
-mAP: 0.3095
-mATE: 0.6461
-mASE: 0.5912
-mAOE: 0.4744
-mAVE: 0.8617
-mAAE: 0.3792
-NDS: 0.3595
-Eval time: 0.8s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.338 | 0.281 | 0.101 | 0.039 | 0.802 | 0.003 |
-|        truck         | 0.030 | 0.610 | 0.272 | 0.067 | 1.569 | 0.000 |
-|         bus          | 0.997 | 0.282 | 0.090 | 0.045 | 1.053 | 0.030 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.858 | 0.146 | 0.233 | 0.104 | 0.214 | 0.000 |
-|      motorcycle      | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|       bicycle        | 0.873 | 0.142 | 0.215 | 0.014 | 0.257 | 0.000 |
-|     traffic_cone     | 0.000 | 1.000 | 1.000 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-Evaluation of Static objects:
-Saving metrics to: outputs/eval/lidar_5_mini/results/pts_bbox
-mAP: 0.5360
-mATE: 0.4677
-mASE: 0.4638
-mAOE: 0.5299
-mAVE: 0.2827
-mAAE: 0.4152
-NDS: 0.5521
-Eval time: 4.1s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.837 | 0.188 | 0.152 | 0.080 | 0.052 | 0.071 |
-|        truck         | 0.905 | 0.171 | 0.131 | 0.028 | 0.047 | 0.000 |
-|         bus          | 0.990 | 0.235 | 0.215 | 0.015 | 0.041 | 0.939 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.690 | 0.438 | 0.252 | 0.565 | 0.049 | 0.311 |
-|      motorcycle      | 0.797 | 0.259 | 0.286 | 0.578 | 0.052 | 0.000 |
-|       bicycle        | 0.314 | 0.300 | 0.250 | 0.503 | 0.020 | 0.000 |
-|     traffic_cone     | 0.828 | 0.086 | 0.353 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-{'all': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.7654, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.8847, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.9215, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.9431, 'pts_bbox_NuScenes/car_trans_err': 0.1928, 'pts_bbox_NuScenes/car_scale_err': 0.149, 'pts_bbox_NuScenes/car_orient_err': 0.075, 'pts_bbox_NuScenes/car_vel_err': 0.1076, 'pts_bbox_NuScenes/car_attr_err': 0.0752, 'pts_bbox_NuScenes/mATE': 0.4403, 'pts_bbox_NuScenes/mASE': 0.4519, 'pts_bbox_NuScenes/mAOE': 0.461, 'pts_bbox_NuScenes/mAVE': 0.417, 'pts_bbox_NuScenes/mAAE': 0.3204, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.8092, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.8851, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.8938, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.9014, 'pts_bbox_NuScenes/truck_trans_err': 0.1707, 'pts_bbox_NuScenes/truck_scale_err': 0.1311, 'pts_bbox_NuScenes/truck_orient_err': 0.0279, 'pts_bbox_NuScenes/truck_vel_err': 0.0713, 'pts_bbox_NuScenes/truck_attr_err': 0.0198, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.9922, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9922, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9922, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9922, 'pts_bbox_NuScenes/bus_trans_err': 0.2597, 'pts_bbox_NuScenes/bus_scale_err': 0.1293, 'pts_bbox_NuScenes/bus_orient_err': 0.038, 'pts_bbox_NuScenes/bus_vel_err': 0.7184, 'pts_bbox_NuScenes/bus_attr_err': 0.3412, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.6472, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.7989, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.8617, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.8973, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.2543, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.287, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.5793, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.055, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.4832, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.5993, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.6437, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.6448, 'pts_bbox_NuScenes/bicycle_trans_err': 0.2505, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2313, 'pts_bbox_NuScenes/bicycle_orient_err': 0.1756, 'pts_bbox_NuScenes/bicycle_vel_err': 0.2088, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.8253, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.8966, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.9275, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.9501, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.1885, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2384, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.253, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.1748, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.1267, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.8149, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.8256, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.8323, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.8397, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.0864, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.3527, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.5842192553454905, 'pts_bbox_NuScenes/mAP': 0.5865342586949334}, 'dynamic': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.2305, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.3551, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.3806, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.3856, 'pts_bbox_NuScenes/car_trans_err': 0.2807, 'pts_bbox_NuScenes/car_scale_err': 0.1013, 'pts_bbox_NuScenes/car_orient_err': 0.0388, 'pts_bbox_NuScenes/car_vel_err': 0.8016, 'pts_bbox_NuScenes/car_attr_err': 0.003, 'pts_bbox_NuScenes/mATE': 0.6461, 'pts_bbox_NuScenes/mASE': 0.5912, 'pts_bbox_NuScenes/mAOE': 0.4744, 'pts_bbox_NuScenes/mAVE': 0.8617, 'pts_bbox_NuScenes/mAAE': 0.3792, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.0226, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.0226, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.074, 'pts_bbox_NuScenes/truck_trans_err': 0.6098, 'pts_bbox_NuScenes/truck_scale_err': 0.2722, 'pts_bbox_NuScenes/truck_orient_err': 0.0674, 'pts_bbox_NuScenes/truck_vel_err': 1.5685, 'pts_bbox_NuScenes/truck_attr_err': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.9966, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9966, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9966, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9966, 'pts_bbox_NuScenes/bus_trans_err': 0.2824, 'pts_bbox_NuScenes/bus_scale_err': 0.0903, 'pts_bbox_NuScenes/bus_orient_err': 0.0454, 'pts_bbox_NuScenes/bus_vel_err': 1.0531, 'pts_bbox_NuScenes/bus_attr_err': 0.0304, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/motorcycle_trans_err': 1.0, 'pts_bbox_NuScenes/motorcycle_scale_err': 1.0, 'pts_bbox_NuScenes/motorcycle_orient_err': 1.0, 'pts_bbox_NuScenes/motorcycle_vel_err': 1.0, 'pts_bbox_NuScenes/motorcycle_attr_err': 1.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.79, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.9, 'pts_bbox_NuScenes/bicycle_trans_err': 0.1425, 'pts_bbox_NuScenes/bicycle_scale_err': 0.215, 'pts_bbox_NuScenes/bicycle_orient_err': 0.0144, 'pts_bbox_NuScenes/bicycle_vel_err': 0.2569, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.83, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.8581, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.8667, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.8766, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.1457, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2327, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.1038, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.2138, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_trans_err': 1.0, 'pts_bbox_NuScenes/traffic_cone_scale_err': 1.0, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.35947479380273223, 'pts_bbox_NuScenes/mAP': 0.30946779873170693}, 'static': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.7378, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.8381, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.8719, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.8984, 'pts_bbox_NuScenes/car_trans_err': 0.1883, 'pts_bbox_NuScenes/car_scale_err': 0.1521, 'pts_bbox_NuScenes/car_orient_err': 0.0796, 'pts_bbox_NuScenes/car_vel_err': 0.0517, 'pts_bbox_NuScenes/car_attr_err': 0.0712, 'pts_bbox_NuScenes/mATE': 0.4677, 'pts_bbox_NuScenes/mASE': 0.4638, 'pts_bbox_NuScenes/mAOE': 0.5299, 'pts_bbox_NuScenes/mAVE': 0.2827, 'pts_bbox_NuScenes/mAAE': 0.4152, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.8427, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.9194, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.9282, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.9282, 'pts_bbox_NuScenes/truck_trans_err': 0.1705, 'pts_bbox_NuScenes/truck_scale_err': 0.1308, 'pts_bbox_NuScenes/truck_orient_err': 0.0278, 'pts_bbox_NuScenes/truck_vel_err': 0.0473, 'pts_bbox_NuScenes/truck_attr_err': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.9896, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9896, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9896, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9896, 'pts_bbox_NuScenes/bus_trans_err': 0.2346, 'pts_bbox_NuScenes/bus_scale_err': 0.2153, 'pts_bbox_NuScenes/bus_orient_err': 0.0154, 'pts_bbox_NuScenes/bus_vel_err': 0.0414, 'pts_bbox_NuScenes/bus_attr_err': 0.9389, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.6437, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.7916, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.8592, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.8938, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.2587, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.286, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.5776, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.0521, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.2579, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.325, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.3363, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.3381, 'pts_bbox_NuScenes/bicycle_trans_err': 0.3001, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2495, 'pts_bbox_NuScenes/bicycle_orient_err': 0.5033, 'pts_bbox_NuScenes/bicycle_vel_err': 0.0201, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.495, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.6316, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.7772, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.8565, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.4379, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2517, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.5652, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.0488, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.3114, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.8149, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.8256, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.8323, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.8397, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.0864, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.3527, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.5520998777212757, 'pts_bbox_NuScenes/mAP': 0.5360365405175781}}
-
-Evaluation results: outputs/eval/lidar_5_mini/results
-    -> código 0
-=== [10:43:47] avaliacao lidar_10
-Evaluation output directory: /content/AsyncBEV/outputs/eval/lidar_10_mini
-load checkpoint from local path: checkpoints/AsyncBEV/cmt_asyncbev_lidar_epoch12.pth
-[                                                  ] 0/81, elapsed: 0s, ETA:[                                  ] 1/81, 0.4 task/s, elapsed: 2s, ETA:   184s[                                  ] 2/81, 0.5 task/s, elapsed: 4s, ETA:   169s[>                                 ] 3/81, 0.5 task/s, elapsed: 6s, ETA:   162s[>                                 ] 4/81, 0.5 task/s, elapsed: 8s, ETA:   161s[>>                               ] 5/81, 0.5 task/s, elapsed: 10s, ETA:   158s[>>                               ] 6/81, 0.5 task/s, elapsed: 12s, ETA:   153s[>>                               ] 7/81, 0.5 task/s, elapsed: 14s, ETA:   150s[>>>                              ] 8/81, 0.5 task/s, elapsed: 16s, ETA:   147s[>>>                              ] 9/81, 0.5 task/s, elapsed: 18s, ETA:   144s[>>>                             ] 10/81, 0.5 task/s, elapsed: 20s, ETA:   141s[>>>>                            ] 11/81, 0.5 task/s, elapsed: 22s, ETA:   139s[>>>>                            ] 12/81, 0.5 task/s, elapsed: 24s, ETA:   138s[>>>>>                           ] 13/81, 0.5 task/s, elapsed: 26s, ETA:   135s[>>>>>                           ] 14/81, 0.5 task/s, elapsed: 28s, ETA:   133s[>>>>>                           ] 15/81, 0.5 task/s, elapsed: 30s, ETA:   131s[>>>>>>                          ] 16/81, 0.5 task/s, elapsed: 32s, ETA:   129s[>>>>>>                          ] 17/81, 0.5 task/s, elapsed: 34s, ETA:   126s[>>>>>>>                         ] 18/81, 0.5 task/s, elapsed: 36s, ETA:   125s[>>>>>>>                         ] 19/81, 0.5 task/s, elapsed: 38s, ETA:   123s[>>>>>>>                         ] 20/81, 0.5 task/s, elapsed: 40s, ETA:   121s[>>>>>>>>                        ] 21/81, 0.5 task/s, elapsed: 42s, ETA:   119s[>>>>>>>>                        ] 22/81, 0.5 task/s, elapsed: 44s, ETA:   117s[>>>>>>>>>                       ] 23/81, 0.5 task/s, elapsed: 46s, ETA:   115s[>>>>>>>>>                       ] 24/81, 0.5 task/s, elapsed: 47s, ETA:   113s[>>>>>>>>>                       ] 25/81, 0.5 task/s, elapsed: 49s, ETA:   111s[>>>>>>>>>>                      ] 26/81, 0.5 task/s, elapsed: 51s, ETA:   109s[>>>>>>>>>>                      ] 27/81, 0.5 task/s, elapsed: 53s, ETA:   107s[>>>>>>>>>>>                     ] 28/81, 0.5 task/s, elapsed: 55s, ETA:   105s[>>>>>>>>>>>                     ] 29/81, 0.5 task/s, elapsed: 57s, ETA:   103s[>>>>>>>>>>>                     ] 30/81, 0.5 task/s, elapsed: 59s, ETA:   101s[>>>>>>>>>>>>                    ] 31/81, 0.5 task/s, elapsed: 61s, ETA:    99s[>>>>>>>>>>>>                    ] 32/81, 0.5 task/s, elapsed: 63s, ETA:    97s[>>>>>>>>>>>>>                   ] 33/81, 0.5 task/s, elapsed: 65s, ETA:    95s[>>>>>>>>>>>>>                   ] 34/81, 0.5 task/s, elapsed: 67s, ETA:    93s[>>>>>>>>>>>>>                   ] 35/81, 0.5 task/s, elapsed: 69s, ETA:    91s[>>>>>>>>>>>>>>                  ] 36/81, 0.5 task/s, elapsed: 71s, ETA:    89s[>>>>>>>>>>>>>>                  ] 37/81, 0.5 task/s, elapsed: 73s, ETA:    87s[>>>>>>>>>>>>>>>                 ] 38/81, 0.5 task/s, elapsed: 75s, ETA:    85s[>>>>>>>>>>>>>>>                 ] 39/81, 0.5 task/s, elapsed: 77s, ETA:    83s[>>>>>>>>>>>>>>>                 ] 40/81, 0.5 task/s, elapsed: 79s, ETA:    81s[>>>>>>>>>>>>>>>>                ] 41/81, 0.5 task/s, elapsed: 81s, ETA:    79s[>>>>>>>>>>>>>>>>                ] 42/81, 0.5 task/s, elapsed: 83s, ETA:    77s[>>>>>>>>>>>>>>>>                ] 43/81, 0.5 task/s, elapsed: 85s, ETA:    75s[>>>>>>>>>>>>>>>>>               ] 44/81, 0.5 task/s, elapsed: 87s, ETA:    73s[>>>>>>>>>>>>>>>>>               ] 45/81, 0.5 task/s, elapsed: 89s, ETA:    71s[>>>>>>>>>>>>>>>>>>              ] 46/81, 0.5 task/s, elapsed: 91s, ETA:    69s[>>>>>>>>>>>>>>>>>>              ] 47/81, 0.5 task/s, elapsed: 93s, ETA:    68s[>>>>>>>>>>>>>>>>>>              ] 48/81, 0.5 task/s, elapsed: 96s, ETA:    66s[>>>>>>>>>>>>>>>>>>>             ] 49/81, 0.5 task/s, elapsed: 98s, ETA:    64s[>>>>>>>>>>>>>>>>>>>            ] 50/81, 0.5 task/s, elapsed: 100s, ETA:    62s[>>>>>>>>>>>>>>>>>>>            ] 51/81, 0.5 task/s, elapsed: 102s, ETA:    60s[>>>>>>>>>>>>>>>>>>>            ] 52/81, 0.5 task/s, elapsed: 104s, ETA:    58s[>>>>>>>>>>>>>>>>>>>>           ] 53/81, 0.5 task/s, elapsed: 106s, ETA:    56s[>>>>>>>>>>>>>>>>>>>>           ] 54/81, 0.5 task/s, elapsed: 108s, ETA:    54s[>>>>>>>>>>>>>>>>>>>>>          ] 55/81, 0.5 task/s, elapsed: 110s, ETA:    52s[>>>>>>>>>>>>>>>>>>>>>          ] 56/81, 0.5 task/s, elapsed: 112s, ETA:    50s[>>>>>>>>>>>>>>>>>>>>>          ] 57/81, 0.5 task/s, elapsed: 114s, ETA:    48s[>>>>>>>>>>>>>>>>>>>>>>         ] 58/81, 0.5 task/s, elapsed: 116s, ETA:    46s[>>>>>>>>>>>>>>>>>>>>>>         ] 59/81, 0.5 task/s, elapsed: 118s, ETA:    44s[>>>>>>>>>>>>>>>>>>>>>>         ] 60/81, 0.5 task/s, elapsed: 120s, ETA:    42s[>>>>>>>>>>>>>>>>>>>>>>>        ] 61/81, 0.5 task/s, elapsed: 122s, ETA:    40s[>>>>>>>>>>>>>>>>>>>>>>>        ] 62/81, 0.5 task/s, elapsed: 125s, ETA:    38s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 63/81, 0.5 task/s, elapsed: 127s, ETA:    36s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 64/81, 0.5 task/s, elapsed: 129s, ETA:    34s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 65/81, 0.5 task/s, elapsed: 131s, ETA:    32s[>>>>>>>>>>>>>>>>>>>>>>>>>      ] 66/81, 0.5 task/s, elapsed: 133s, ETA:    30s[>>>>>>>>>>>>>>>>>>>>>>>>>      ] 67/81, 0.5 task/s, elapsed: 135s, ETA:    28s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 68/81, 0.5 task/s, elapsed: 137s, ETA:    26s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 69/81, 0.5 task/s, elapsed: 139s, ETA:    24s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 70/81, 0.5 task/s, elapsed: 141s, ETA:    22s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 71/81, 0.5 task/s, elapsed: 144s, ETA:    20s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 72/81, 0.5 task/s, elapsed: 146s, ETA:    18s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 73/81, 0.5 task/s, elapsed: 148s, ETA:    16s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 74/81, 0.5 task/s, elapsed: 150s, ETA:    14s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 75/81, 0.5 task/s, elapsed: 152s, ETA:    12s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 76/81, 0.5 task/s, elapsed: 154s, ETA:    10s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 77/81, 0.5 task/s, elapsed: 156s, ETA:     8s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 0.5 task/s, elapsed: 158s, ETA:     6s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 79/81, 0.5 task/s, elapsed: 160s, ETA:     4s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 0.5 task/s, elapsed: 162s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 0.5 task/s, elapsed: 164s, ETA:     0s
-Formating bboxes of pts_bbox
-Start to convert detection format...
-[                                                  ] 0/81, elapsed: 0s, ETA:[                                 ] 1/81, 12.9 task/s, elapsed: 0s, ETA:     6s[                                 ] 2/81, 13.2 task/s, elapsed: 0s, ETA:     6s[>                                ] 3/81, 13.2 task/s, elapsed: 0s, ETA:     6s[>                                ] 4/81, 13.1 task/s, elapsed: 0s, ETA:     6s[>>                               ] 5/81, 13.1 task/s, elapsed: 0s, ETA:     6s[>>                               ] 6/81, 13.2 task/s, elapsed: 0s, ETA:     6s[>>                               ] 7/81, 13.1 task/s, elapsed: 1s, ETA:     6s[>>>                              ] 8/81, 12.9 task/s, elapsed: 1s, ETA:     6s[>>>                              ] 9/81, 12.8 task/s, elapsed: 1s, ETA:     6s[>>>                             ] 10/81, 12.7 task/s, elapsed: 1s, ETA:     6s[>>>>                            ] 11/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>                            ] 12/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 13/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 14/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 15/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>>>                          ] 16/81, 12.9 task/s, elapsed: 1s, ETA:     5s[>>>>>>                          ] 17/81, 12.9 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 18/81, 12.8 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 19/81, 12.9 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 20/81, 12.9 task/s, elapsed: 2s, ETA:     5s[>>>>>>>>                        ] 21/81, 13.0 task/s, elapsed: 2s, ETA:     5s[>>>>>>>>                        ] 22/81, 13.0 task/s, elapsed: 2s, ETA:     5s[>>>>>>>>>                       ] 23/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 24/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 25/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>                      ] 26/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>                      ] 27/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 28/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 29/81, 13.1 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 30/81, 13.2 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>                    ] 31/81, 13.2 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>                    ] 32/81, 13.2 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>>                   ] 33/81, 13.1 task/s, elapsed: 3s, ETA:     4s[>>>>>>>>>>>>>                   ] 34/81, 13.1 task/s, elapsed: 3s, ETA:     4s[>>>>>>>>>>>>>                   ] 35/81, 13.1 task/s, elapsed: 3s, ETA:     4s[>>>>>>>>>>>>>>                  ] 36/81, 13.1 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>                  ] 37/81, 13.1 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 38/81, 13.1 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 39/81, 13.1 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 40/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 41/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 42/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 43/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>>               ] 44/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>>               ] 45/81, 13.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>>>              ] 46/81, 12.9 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>              ] 47/81, 12.9 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>              ] 48/81, 12.8 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>>             ] 49/81, 12.0 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>>             ] 50/81, 12.1 task/s, elapsed: 4s, ETA:     3s[>>>>>>>>>>>>>>>>>>>>            ] 51/81, 12.2 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 52/81, 12.3 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 53/81, 12.4 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>           ] 54/81, 12.5 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>           ] 55/81, 12.6 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 56/81, 12.7 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 57/81, 12.8 task/s, elapsed: 4s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 58/81, 12.9 task/s, elapsed: 5s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>         ] 59/81, 12.9 task/s, elapsed: 5s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>         ] 60/81, 13.0 task/s, elapsed: 5s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 61/81, 13.1 task/s, elapsed: 5s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 62/81, 13.1 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 63/81, 13.2 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>       ] 64/81, 13.3 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>       ] 65/81, 13.4 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 66/81, 13.5 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 67/81, 13.5 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 68/81, 13.6 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 69/81, 13.7 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 70/81, 13.7 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 71/81, 13.8 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 72/81, 13.9 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 73/81, 13.9 task/s, elapsed: 5s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 74/81, 14.0 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 75/81, 14.1 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 76/81, 14.1 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 77/81, 14.2 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 14.3 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 79/81, 14.3 task/s, elapsed: 6s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 14.4 task/s, elapsed: 6s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 14.5 task/s, elapsed: 6s, ETA:     0s/usr/local/envs/asyncbev/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
-  warnings.warn(
-/usr/local/envs/asyncbev/lib/python3.8/site-packages/torch/nn/functional.py:780: UserWarning: Note that order of the arguments: ceil_mode and return_indices will changeto match the args list in nn.MaxPool2d in a future release.
-  warnings.warn("Note that order of the arguments: ceil_mode and return_indices will change"
-/usr/local/envs/asyncbev/lib/python3.8/site-packages/torch/functional.py:568: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2228.)
-  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/models/dense_heads/cmt_head.py:53: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
-  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
-  bbox_index = indexs // self.num_classes
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:77: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
-  self.post_center_range = torch.tensor(
-
-Results writes to outputs/eval/lidar_10_mini/results/pts_bbox/results_nusc.json
-Evaluating bboxes of pts_bbox
-======
-Loading NuScenes tables for version v1.0-mini...
-23 category,
-8 attribute,
-4 visibility,
-911 instance,
-12 sensor,
-120 calibrated_sensor,
-31206 ego_pose,
-8 log,
-10 scene,
-404 sample,
-31206 sample_data,
-18538 sample_annotation,
-4 map,
-Done loading in 0.548 seconds.
-======
-Reverse indexing ...
-Done reverse indexing in 0.3 seconds.
-======
-Initializing nuScenes detection evaluation
-Loaded results from outputs/eval/lidar_10_mini/results/pts_bbox/results_nusc.json. Found detections for 81 samples.
-Loading annotations for mini_val split from nuScenes version: v1.0-mini
-  0%|          | 0/81 [00:00<?, ?it/s] 43%|████▎     | 35/81 [00:00<00:00, 342.16it/s] 86%|████████▋ | 70/81 [00:00<00:00, 314.11it/s]100%|██████████| 81/81 [00:00<00:00, 326.24it/s]Loaded ground truth annotations for 81 samples.
-Loaded dynamic annotations for 81 samples.
-Loaded static annotations for 81 samples.
-Filtering predictions
-=> Original number of boxes: 18472
-=> After distance based filtering: 18466
-=> After LIDAR and RADAR points based filtering: 18466
-=> After bike rack filtering: 18371
-
-Filtering dynamic predictions
-=> Original number of boxes: 3227
-=> After distance based filtering: 3225
-=> After LIDAR and RADAR points based filtering: 3225
-=> After bike rack filtering: 3224
-
-Filtering static predictions
-=> Original number of boxes: 15245
-=> After distance based filtering: 15241
-=> After LIDAR and RADAR points based filtering: 15241
-=> After bike rack filtering: 15147
-
-Filtering all ground truth annotations.
-=> Original number of boxes: 4441
-=> After distance based filtering: 3785
-=> After LIDAR and RADAR points based filtering: 3393
-=> After bike rack filtering: 3393
-
-Filtering dynamic ground truth boxes
-=> Original number of boxes: 1335
-=> After distance based filtering: 1033
-=> After LIDAR and RADAR points based filtering: 975
-=> After bike rack filtering: 975
-
-Filtering static ground truth boxes
-=> Original number of boxes: 3106
-=> After distance based filtering: 2752
-=> After LIDAR and RADAR points based filtering: 2418
-=> After bike rack filtering: 2418
-
-Accumulating metric data...
-Calculating metrics...
-Accumulating metric data...
-Calculating metrics...
-Accumulating metric data...
-Calculating metrics...
-####################
-Evaluation of All objects:
-Saving metrics to: outputs/eval/lidar_10_mini/results/pts_bbox
-mAP: 0.5612
-mATE: 0.4613
-mASE: 0.4528
-mAOE: 0.4734
-mAVE: 0.4214
-mAAE: 0.3223
-NDS: 0.5675
-Eval time: 3.5s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.859 | 0.207 | 0.150 | 0.090 | 0.110 | 0.080 |
-|        truck         | 0.889 | 0.179 | 0.141 | 0.062 | 0.081 | 0.036 |
-|         bus          | 0.870 | 0.299 | 0.123 | 0.069 | 0.739 | 0.338 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.887 | 0.224 | 0.233 | 0.250 | 0.186 | 0.125 |
-|      motorcycle      | 0.805 | 0.287 | 0.292 | 0.614 | 0.057 | 0.000 |
-|       bicycle        | 0.530 | 0.317 | 0.230 | 0.176 | 0.199 | 0.000 |
-|     traffic_cone     | 0.773 | 0.100 | 0.360 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-Evaluation of Dynamic objects:
-Saving metrics to: outputs/eval/lidar_10_mini/results/pts_bbox
-mAP: 0.2936
-mATE: 0.6799
-mASE: 0.5926
-mAOE: 0.4798
-mAVE: 0.8438
-mAAE: 0.3797
-NDS: 0.3492
-Eval time: 0.7s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.315 | 0.359 | 0.102 | 0.060 | 0.900 | 0.003 |
-|        truck         | 0.072 | 0.694 | 0.284 | 0.059 | 1.282 | 0.000 |
-|         bus          | 0.842 | 0.337 | 0.088 | 0.078 | 1.088 | 0.034 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.838 | 0.186 | 0.229 | 0.107 | 0.223 | 0.000 |
-|      motorcycle      | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|       bicycle        | 0.870 | 0.223 | 0.223 | 0.014 | 0.258 | 0.000 |
-|     traffic_cone     | 0.000 | 1.000 | 1.000 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-Evaluation of Static objects:
-Saving metrics to: outputs/eval/lidar_10_mini/results/pts_bbox
-mAP: 0.5174
-mATE: 0.4726
-mASE: 0.4610
-mAOE: 0.5128
-mAVE: 0.2839
-mAAE: 0.4110
-NDS: 0.5446
-Eval time: 4.2s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.822 | 0.195 | 0.153 | 0.092 | 0.052 | 0.075 |
-|        truck         | 0.910 | 0.177 | 0.142 | 0.063 | 0.052 | 0.000 |
-|         bus          | 0.990 | 0.191 | 0.193 | 0.144 | 0.043 | 0.914 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.666 | 0.447 | 0.243 | 0.546 | 0.052 | 0.299 |
-|      motorcycle      | 0.802 | 0.294 | 0.291 | 0.590 | 0.054 | 0.000 |
-|       bicycle        | 0.211 | 0.322 | 0.228 | 0.180 | 0.017 | 0.000 |
-|     traffic_cone     | 0.773 | 0.100 | 0.360 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-{'all': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.7294, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.8654, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.9083, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.9342, 'pts_bbox_NuScenes/car_trans_err': 0.2068, 'pts_bbox_NuScenes/car_scale_err': 0.1496, 'pts_bbox_NuScenes/car_orient_err': 0.0899, 'pts_bbox_NuScenes/car_vel_err': 0.1105, 'pts_bbox_NuScenes/car_attr_err': 0.0797, 'pts_bbox_NuScenes/mATE': 0.4613, 'pts_bbox_NuScenes/mASE': 0.4528, 'pts_bbox_NuScenes/mAOE': 0.4734, 'pts_bbox_NuScenes/mAVE': 0.4214, 'pts_bbox_NuScenes/mAAE': 0.3223, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.8527, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.8835, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.9056, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.913, 'pts_bbox_NuScenes/truck_trans_err': 0.1791, 'pts_bbox_NuScenes/truck_scale_err': 0.1409, 'pts_bbox_NuScenes/truck_orient_err': 0.0625, 'pts_bbox_NuScenes/truck_vel_err': 0.0807, 'pts_bbox_NuScenes/truck_attr_err': 0.036, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.4998, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9929, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9929, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9929, 'pts_bbox_NuScenes/bus_trans_err': 0.2988, 'pts_bbox_NuScenes/bus_scale_err': 0.1229, 'pts_bbox_NuScenes/bus_orient_err': 0.0689, 'pts_bbox_NuScenes/bus_vel_err': 0.7388, 'pts_bbox_NuScenes/bus_attr_err': 0.3384, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.6711, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.8015, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.8597, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.8883, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.2875, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.2918, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.6141, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.0568, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.4281, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.5244, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.5629, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.6027, 'pts_bbox_NuScenes/bicycle_trans_err': 0.3173, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2299, 'pts_bbox_NuScenes/bicycle_orient_err': 0.1757, 'pts_bbox_NuScenes/bicycle_vel_err': 0.1993, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.7853, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.8892, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.927, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.9454, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.2244, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2333, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.2495, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.1855, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.1245, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.6862, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.7873, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.8021, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.8152, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.0995, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.36, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.5674573455170921, 'pts_bbox_NuScenes/mAP': 0.561184312407289}, 'dynamic': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.1676, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.333, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.3753, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.3822, 'pts_bbox_NuScenes/car_trans_err': 0.3593, 'pts_bbox_NuScenes/car_scale_err': 0.1022, 'pts_bbox_NuScenes/car_orient_err': 0.06, 'pts_bbox_NuScenes/car_vel_err': 0.8998, 'pts_bbox_NuScenes/car_attr_err': 0.0033, 'pts_bbox_NuScenes/mATE': 0.6799, 'pts_bbox_NuScenes/mASE': 0.5926, 'pts_bbox_NuScenes/mAOE': 0.4798, 'pts_bbox_NuScenes/mAVE': 0.8438, 'pts_bbox_NuScenes/mAAE': 0.3797, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.0011, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.0258, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.0869, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.1725, 'pts_bbox_NuScenes/truck_trans_err': 0.6939, 'pts_bbox_NuScenes/truck_scale_err': 0.2845, 'pts_bbox_NuScenes/truck_orient_err': 0.0593, 'pts_bbox_NuScenes/truck_vel_err': 1.2825, 'pts_bbox_NuScenes/truck_attr_err': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.38, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9966, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9966, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9966, 'pts_bbox_NuScenes/bus_trans_err': 0.3375, 'pts_bbox_NuScenes/bus_scale_err': 0.0879, 'pts_bbox_NuScenes/bus_orient_err': 0.0776, 'pts_bbox_NuScenes/bus_vel_err': 1.0877, 'pts_bbox_NuScenes/bus_attr_err': 0.0343, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/motorcycle_trans_err': 1.0, 'pts_bbox_NuScenes/motorcycle_scale_err': 1.0, 'pts_bbox_NuScenes/motorcycle_orient_err': 1.0, 'pts_bbox_NuScenes/motorcycle_vel_err': 1.0, 'pts_bbox_NuScenes/motorcycle_attr_err': 1.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.7784, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.9, 'pts_bbox_NuScenes/bicycle_trans_err': 0.2232, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2231, 'pts_bbox_NuScenes/bicycle_orient_err': 0.014, 'pts_bbox_NuScenes/bicycle_vel_err': 0.2576, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.7846, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.847, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.8525, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.8662, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.1856, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2289, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.1073, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.2226, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_trans_err': 1.0, 'pts_bbox_NuScenes/traffic_cone_scale_err': 1.0, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.34919996320649915, 'pts_bbox_NuScenes/mAP': 0.2935725117194138}, 'static': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.7147, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.824, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.8593, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.8904, 'pts_bbox_NuScenes/car_trans_err': 0.1954, 'pts_bbox_NuScenes/car_scale_err': 0.1525, 'pts_bbox_NuScenes/car_orient_err': 0.0924, 'pts_bbox_NuScenes/car_vel_err': 0.0523, 'pts_bbox_NuScenes/car_attr_err': 0.0749, 'pts_bbox_NuScenes/mATE': 0.4726, 'pts_bbox_NuScenes/mASE': 0.461, 'pts_bbox_NuScenes/mAOE': 0.5128, 'pts_bbox_NuScenes/mAVE': 0.2839, 'pts_bbox_NuScenes/mAAE': 0.411, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.8738, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.9103, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.9282, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.9282, 'pts_bbox_NuScenes/truck_trans_err': 0.1772, 'pts_bbox_NuScenes/truck_scale_err': 0.1424, 'pts_bbox_NuScenes/truck_orient_err': 0.0628, 'pts_bbox_NuScenes/truck_vel_err': 0.0521, 'pts_bbox_NuScenes/truck_attr_err': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.9902, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9902, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9902, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9902, 'pts_bbox_NuScenes/bus_trans_err': 0.1911, 'pts_bbox_NuScenes/bus_scale_err': 0.1927, 'pts_bbox_NuScenes/bus_orient_err': 0.1444, 'pts_bbox_NuScenes/bus_vel_err': 0.0433, 'pts_bbox_NuScenes/bus_attr_err': 0.9142, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.6703, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.7935, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.8569, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.8876, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.294, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.2915, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.5902, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.0543, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.1796, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.206, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.206, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.253, 'pts_bbox_NuScenes/bicycle_trans_err': 0.3219, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2277, 'pts_bbox_NuScenes/bicycle_orient_err': 0.18, 'pts_bbox_NuScenes/bicycle_vel_err': 0.0174, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.4602, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.6188, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.7488, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.8358, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.4472, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2432, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.5455, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.0516, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.2989, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.6862, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.7873, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.8021, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.8152, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.0995, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.36, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.5445833619415212, 'pts_bbox_NuScenes/mAP': 0.5174283752758798}}
-
-Evaluation results: outputs/eval/lidar_10_mini/results
-    -> código 0
-=== [10:47:09] avaliacao lidar_0
-Evaluation output directory: /content/AsyncBEV/outputs/eval/lidar_0_mini
-load checkpoint from local path: checkpoints/AsyncBEV/cmt_asyncbev_lidar_epoch12.pth
-[                                                  ] 0/81, elapsed: 0s, ETA:[                                  ] 1/81, 0.5 task/s, elapsed: 2s, ETA:   171s[                                  ] 2/81, 0.5 task/s, elapsed: 4s, ETA:   160s[>                                 ] 3/81, 0.5 task/s, elapsed: 6s, ETA:   156s[>                                 ] 4/81, 0.5 task/s, elapsed: 8s, ETA:   153s[>>                               ] 5/81, 0.5 task/s, elapsed: 10s, ETA:   152s[>>                               ] 6/81, 0.5 task/s, elapsed: 12s, ETA:   151s[>>                               ] 7/81, 0.5 task/s, elapsed: 14s, ETA:   149s[>>>                              ] 8/81, 0.5 task/s, elapsed: 16s, ETA:   146s[>>>                              ] 9/81, 0.5 task/s, elapsed: 18s, ETA:   144s[>>>                             ] 10/81, 0.5 task/s, elapsed: 20s, ETA:   142s[>>>>                            ] 11/81, 0.5 task/s, elapsed: 22s, ETA:   139s[>>>>                            ] 12/81, 0.5 task/s, elapsed: 24s, ETA:   138s[>>>>>                           ] 13/81, 0.5 task/s, elapsed: 26s, ETA:   136s[>>>>>                           ] 14/81, 0.5 task/s, elapsed: 28s, ETA:   134s[>>>>>                           ] 15/81, 0.5 task/s, elapsed: 30s, ETA:   132s[>>>>>>                          ] 16/81, 0.5 task/s, elapsed: 32s, ETA:   130s[>>>>>>                          ] 17/81, 0.5 task/s, elapsed: 34s, ETA:   128s[>>>>>>>                         ] 18/81, 0.5 task/s, elapsed: 36s, ETA:   126s[>>>>>>>                         ] 19/81, 0.5 task/s, elapsed: 38s, ETA:   124s[>>>>>>>                         ] 20/81, 0.5 task/s, elapsed: 40s, ETA:   123s[>>>>>>>>                        ] 21/81, 0.5 task/s, elapsed: 42s, ETA:   121s[>>>>>>>>                        ] 22/81, 0.5 task/s, elapsed: 44s, ETA:   119s[>>>>>>>>>                       ] 23/81, 0.5 task/s, elapsed: 46s, ETA:   117s[>>>>>>>>>                       ] 24/81, 0.5 task/s, elapsed: 48s, ETA:   115s[>>>>>>>>>                       ] 25/81, 0.5 task/s, elapsed: 50s, ETA:   113s[>>>>>>>>>>                      ] 26/81, 0.5 task/s, elapsed: 53s, ETA:   111s[>>>>>>>>>>                      ] 27/81, 0.5 task/s, elapsed: 55s, ETA:   109s[>>>>>>>>>>>                     ] 28/81, 0.5 task/s, elapsed: 57s, ETA:   107s[>>>>>>>>>>>                     ] 29/81, 0.5 task/s, elapsed: 59s, ETA:   105s[>>>>>>>>>>>                     ] 30/81, 0.5 task/s, elapsed: 61s, ETA:   103s[>>>>>>>>>>>>                    ] 31/81, 0.5 task/s, elapsed: 63s, ETA:   101s[>>>>>>>>>>>>                    ] 32/81, 0.5 task/s, elapsed: 65s, ETA:    99s[>>>>>>>>>>>>>                   ] 33/81, 0.5 task/s, elapsed: 67s, ETA:    98s[>>>>>>>>>>>>>                   ] 34/81, 0.5 task/s, elapsed: 69s, ETA:    96s[>>>>>>>>>>>>>                   ] 35/81, 0.5 task/s, elapsed: 71s, ETA:    94s[>>>>>>>>>>>>>>                  ] 36/81, 0.5 task/s, elapsed: 73s, ETA:    92s[>>>>>>>>>>>>>>                  ] 37/81, 0.5 task/s, elapsed: 75s, ETA:    90s[>>>>>>>>>>>>>>>                 ] 38/81, 0.5 task/s, elapsed: 77s, ETA:    88s[>>>>>>>>>>>>>>>                 ] 39/81, 0.5 task/s, elapsed: 79s, ETA:    85s[>>>>>>>>>>>>>>>                 ] 40/81, 0.5 task/s, elapsed: 82s, ETA:    84s[>>>>>>>>>>>>>>>>                ] 41/81, 0.5 task/s, elapsed: 84s, ETA:    82s[>>>>>>>>>>>>>>>>                ] 42/81, 0.5 task/s, elapsed: 86s, ETA:    80s[>>>>>>>>>>>>>>>>                ] 43/81, 0.5 task/s, elapsed: 88s, ETA:    78s[>>>>>>>>>>>>>>>>>               ] 44/81, 0.5 task/s, elapsed: 90s, ETA:    75s[>>>>>>>>>>>>>>>>>               ] 45/81, 0.5 task/s, elapsed: 92s, ETA:    73s[>>>>>>>>>>>>>>>>>>              ] 46/81, 0.5 task/s, elapsed: 94s, ETA:    71s[>>>>>>>>>>>>>>>>>>              ] 47/81, 0.5 task/s, elapsed: 96s, ETA:    69s[>>>>>>>>>>>>>>>>>>              ] 48/81, 0.5 task/s, elapsed: 98s, ETA:    68s[>>>>>>>>>>>>>>>>>>             ] 49/81, 0.5 task/s, elapsed: 100s, ETA:    66s[>>>>>>>>>>>>>>>>>>>            ] 50/81, 0.5 task/s, elapsed: 102s, ETA:    63s[>>>>>>>>>>>>>>>>>>>            ] 51/81, 0.5 task/s, elapsed: 104s, ETA:    61s[>>>>>>>>>>>>>>>>>>>            ] 52/81, 0.5 task/s, elapsed: 107s, ETA:    59s[>>>>>>>>>>>>>>>>>>>>           ] 53/81, 0.5 task/s, elapsed: 109s, ETA:    57s[>>>>>>>>>>>>>>>>>>>>           ] 54/81, 0.5 task/s, elapsed: 111s, ETA:    55s[>>>>>>>>>>>>>>>>>>>>>          ] 55/81, 0.5 task/s, elapsed: 113s, ETA:    53s[>>>>>>>>>>>>>>>>>>>>>          ] 56/81, 0.5 task/s, elapsed: 115s, ETA:    51s[>>>>>>>>>>>>>>>>>>>>>          ] 57/81, 0.5 task/s, elapsed: 117s, ETA:    49s[>>>>>>>>>>>>>>>>>>>>>>         ] 58/81, 0.5 task/s, elapsed: 119s, ETA:    47s[>>>>>>>>>>>>>>>>>>>>>>         ] 59/81, 0.5 task/s, elapsed: 121s, ETA:    45s[>>>>>>>>>>>>>>>>>>>>>>         ] 60/81, 0.5 task/s, elapsed: 124s, ETA:    43s[>>>>>>>>>>>>>>>>>>>>>>>        ] 61/81, 0.5 task/s, elapsed: 126s, ETA:    41s[>>>>>>>>>>>>>>>>>>>>>>>        ] 62/81, 0.5 task/s, elapsed: 128s, ETA:    39s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 63/81, 0.5 task/s, elapsed: 130s, ETA:    37s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 64/81, 0.5 task/s, elapsed: 132s, ETA:    35s[>>>>>>>>>>>>>>>>>>>>>>>>       ] 65/81, 0.5 task/s, elapsed: 134s, ETA:    33s[>>>>>>>>>>>>>>>>>>>>>>>>>      ] 66/81, 0.5 task/s, elapsed: 136s, ETA:    31s[>>>>>>>>>>>>>>>>>>>>>>>>>      ] 67/81, 0.5 task/s, elapsed: 139s, ETA:    29s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 68/81, 0.5 task/s, elapsed: 141s, ETA:    27s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 69/81, 0.5 task/s, elapsed: 143s, ETA:    25s[>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 70/81, 0.5 task/s, elapsed: 145s, ETA:    23s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 71/81, 0.5 task/s, elapsed: 147s, ETA:    21s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 72/81, 0.5 task/s, elapsed: 149s, ETA:    19s[>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 73/81, 0.5 task/s, elapsed: 151s, ETA:    17s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 74/81, 0.5 task/s, elapsed: 154s, ETA:    15s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 75/81, 0.5 task/s, elapsed: 156s, ETA:    12s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 76/81, 0.5 task/s, elapsed: 158s, ETA:    10s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 77/81, 0.5 task/s, elapsed: 160s, ETA:     8s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 0.5 task/s, elapsed: 162s, ETA:     6s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 79/81, 0.5 task/s, elapsed: 164s, ETA:     4s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 0.5 task/s, elapsed: 166s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 0.5 task/s, elapsed: 168s, ETA:     0s
-Formating bboxes of pts_bbox
-Start to convert detection format...
-[                                                  ] 0/81, elapsed: 0s, ETA:[                                 ] 1/81, 12.8 task/s, elapsed: 0s, ETA:     6s[                                 ] 2/81, 13.2 task/s, elapsed: 0s, ETA:     6s[>                                ] 3/81, 13.3 task/s, elapsed: 0s, ETA:     6s[>                                ] 4/81, 13.3 task/s, elapsed: 0s, ETA:     6s[>>                               ] 5/81, 13.4 task/s, elapsed: 0s, ETA:     6s[>>                               ] 6/81, 13.5 task/s, elapsed: 0s, ETA:     6s[>>                               ] 7/81, 13.6 task/s, elapsed: 1s, ETA:     5s[>>>                              ] 8/81, 13.6 task/s, elapsed: 1s, ETA:     5s[>>>                              ] 9/81, 13.6 task/s, elapsed: 1s, ETA:     5s[>>>                             ] 10/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>                            ] 11/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>                            ] 12/81, 13.8 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 13/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 14/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>                           ] 15/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>>                          ] 16/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>>                          ] 17/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 18/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 19/81, 13.7 task/s, elapsed: 1s, ETA:     5s[>>>>>>>                         ] 20/81, 13.7 task/s, elapsed: 1s, ETA:     4s[>>>>>>>>                        ] 21/81, 13.7 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>                        ] 22/81, 13.7 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 23/81, 13.7 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 24/81, 13.6 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>                       ] 25/81, 13.6 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>                      ] 26/81, 13.5 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>                      ] 27/81, 13.4 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 28/81, 13.4 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 29/81, 13.6 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>                     ] 30/81, 13.8 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>                    ] 31/81, 14.0 task/s, elapsed: 2s, ETA:     4s[>>>>>>>>>>>>                    ] 32/81, 14.2 task/s, elapsed: 2s, ETA:     3s[>>>>>>>>>>>>>                   ] 33/81, 14.3 task/s, elapsed: 2s, ETA:     3s[>>>>>>>>>>>>>                   ] 34/81, 14.4 task/s, elapsed: 2s, ETA:     3s[>>>>>>>>>>>>>                   ] 35/81, 14.6 task/s, elapsed: 2s, ETA:     3s[>>>>>>>>>>>>>>                  ] 36/81, 14.7 task/s, elapsed: 2s, ETA:     3s[>>>>>>>>>>>>>>                  ] 37/81, 14.9 task/s, elapsed: 2s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 38/81, 15.0 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 39/81, 15.1 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>                 ] 40/81, 15.2 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 41/81, 15.4 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 42/81, 15.5 task/s, elapsed: 3s, ETA:     3s[>>>>>>>>>>>>>>>>                ] 43/81, 15.6 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>               ] 44/81, 15.7 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>               ] 45/81, 15.8 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>              ] 46/81, 15.9 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>              ] 47/81, 16.0 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>              ] 48/81, 16.1 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>             ] 49/81, 16.2 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>             ] 50/81, 16.2 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 51/81, 16.2 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 52/81, 16.3 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>            ] 53/81, 16.4 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>           ] 54/81, 16.5 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>           ] 55/81, 16.5 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 56/81, 16.6 task/s, elapsed: 3s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>          ] 57/81, 16.7 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>          ] 58/81, 16.7 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>         ] 59/81, 16.6 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>         ] 60/81, 16.7 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 61/81, 16.7 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 62/81, 16.8 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>        ] 63/81, 16.9 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>       ] 64/81, 16.9 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>       ] 65/81, 17.0 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 66/81, 17.0 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 67/81, 16.4 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 68/81, 16.4 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 69/81, 16.4 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 70/81, 16.5 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 71/81, 16.6 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 72/81, 16.6 task/s, elapsed: 4s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 73/81, 16.7 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 74/81, 16.7 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 75/81, 16.8 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 76/81, 16.8 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 77/81, 16.9 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 16.9 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 79/81, 17.0 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 17.0 task/s, elapsed: 5s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 17.0 task/s, elapsed: 5s, ETA:     0s/usr/local/envs/asyncbev/lib/python3.8/site-packages/mmdet/utils/compat_config.py:28: UserWarning: config is now expected to have a `runner` section, please set `runner` in your config.
-  warnings.warn(
-/usr/local/envs/asyncbev/lib/python3.8/site-packages/torch/nn/functional.py:780: UserWarning: Note that order of the arguments: ceil_mode and return_indices will changeto match the args list in nn.MaxPool2d in a future release.
-  warnings.warn("Note that order of the arguments: ceil_mode and return_indices will change"
-/usr/local/envs/asyncbev/lib/python3.8/site-packages/torch/functional.py:568: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at  ../aten/src/ATen/native/TensorShape.cpp:2228.)
-  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/models/dense_heads/cmt_head.py:53: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
-  dim_t = 2 * (dim_t // 2) / num_pos_feats + 1
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:64: UserWarning: __floordiv__ is deprecated, and its behavior will change in a future version of pytorch. It currently rounds toward 0 (like the 'trunc' function NOT 'floor'). This results in incorrect rounding for negative values. To keep the current behavior, use torch.div(a, b, rounding_mode='trunc'), or for actual floor division, use torch.div(a, b, rounding_mode='floor').
-  bbox_index = indexs // self.num_classes
-/content/AsyncBEV/projects/CMT/mmdet3d_plugin/core/bbox/coders/multi_task_bbox_coder.py:77: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
-  self.post_center_range = torch.tensor(
-
-Results writes to outputs/eval/lidar_0_mini/results/pts_bbox/results_nusc.json
-Evaluating bboxes of pts_bbox
-======
-Loading NuScenes tables for version v1.0-mini...
-23 category,
-8 attribute,
-4 visibility,
-911 instance,
-12 sensor,
-120 calibrated_sensor,
-31206 ego_pose,
-8 log,
-10 scene,
-404 sample,
-31206 sample_data,
-18538 sample_annotation,
-4 map,
-Done loading in 0.531 seconds.
-======
-Reverse indexing ...
-Done reverse indexing in 0.1 seconds.
-======
-Initializing nuScenes detection evaluation
-Loaded results from outputs/eval/lidar_0_mini/results/pts_bbox/results_nusc.json. Found detections for 81 samples.
-Loading annotations for mini_val split from nuScenes version: v1.0-mini
-  0%|          | 0/81 [00:00<?, ?it/s] 46%|████▌     | 37/81 [00:00<00:00, 361.74it/s] 91%|█████████▏| 74/81 [00:00<00:00, 326.07it/s]100%|██████████| 81/81 [00:00<00:00, 337.40it/s]Loaded ground truth annotations for 81 samples.
-Loaded dynamic annotations for 81 samples.
-Loaded static annotations for 81 samples.
-Filtering predictions
-=> Original number of boxes: 18238
-=> After distance based filtering: 18235
-=> After LIDAR and RADAR points based filtering: 18235
-=> After bike rack filtering: 18114
-
-Filtering dynamic predictions
-=> Original number of boxes: 2760
-=> After distance based filtering: 2759
-=> After LIDAR and RADAR points based filtering: 2759
-=> After bike rack filtering: 2759
-
-Filtering static predictions
-=> Original number of boxes: 15478
-=> After distance based filtering: 15476
-=> After LIDAR and RADAR points based filtering: 15476
-=> After bike rack filtering: 15355
-
-Filtering all ground truth annotations.
-=> Original number of boxes: 4441
-=> After distance based filtering: 3785
-=> After LIDAR and RADAR points based filtering: 3393
-=> After bike rack filtering: 3393
-
-Filtering dynamic ground truth boxes
-=> Original number of boxes: 1335
-=> After distance based filtering: 1033
-=> After LIDAR and RADAR points based filtering: 975
-=> After bike rack filtering: 975
-
-Filtering static ground truth boxes
-=> Original number of boxes: 3106
-=> After distance based filtering: 2752
-=> After LIDAR and RADAR points based filtering: 2418
-=> After bike rack filtering: 2418
-
-Accumulating metric data...
-Calculating metrics...
-Accumulating metric data...
-Calculating metrics...
-Accumulating metric data...
-Calculating metrics...
-####################
-Evaluation of All objects:
-Saving metrics to: outputs/eval/lidar_0_mini/results/pts_bbox
-mAP: 0.6012
-mATE: 0.4209
-mASE: 0.4512
-mAOE: 0.4489
-mAVE: 0.4040
-mAAE: 0.3204
-NDS: 0.5961
-Eval time: 3.1s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.911 | 0.172 | 0.148 | 0.068 | 0.104 | 0.072 |
-|        truck         | 0.877 | 0.156 | 0.130 | 0.021 | 0.067 | 0.021 |
-|         bus          | 0.992 | 0.198 | 0.124 | 0.025 | 0.594 | 0.342 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.904 | 0.157 | 0.236 | 0.248 | 0.168 | 0.128 |
-|      motorcycle      | 0.810 | 0.240 | 0.292 | 0.598 | 0.053 | 0.000 |
-|       bicycle        | 0.642 | 0.209 | 0.231 | 0.079 | 0.246 | 0.000 |
-|     traffic_cone     | 0.877 | 0.077 | 0.351 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-Evaluation of Dynamic objects:
-Saving metrics to: outputs/eval/lidar_0_mini/results/pts_bbox
-mAP: 0.3141
-mATE: 0.6375
-mASE: 0.5938
-mAOE: 0.4684
-mAVE: 0.8153
-mAAE: 0.3797
-NDS: 0.3676
-Eval time: 1.0s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.383 | 0.211 | 0.103 | 0.029 | 0.700 | 0.008 |
-|        truck         | 0.047 | 0.713 | 0.289 | 0.044 | 1.419 | 0.000 |
-|         bus          | 0.944 | 0.176 | 0.090 | 0.028 | 0.888 | 0.030 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.866 | 0.110 | 0.231 | 0.101 | 0.203 | 0.000 |
-|      motorcycle      | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|       bicycle        | 0.900 | 0.166 | 0.225 | 0.014 | 0.312 | 0.000 |
-|     traffic_cone     | 0.000 | 1.000 | 1.000 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-Evaluation of Static objects:
-Saving metrics to: outputs/eval/lidar_0_mini/results/pts_bbox
-mAP: 0.5339
-mATE: 0.4500
-mASE: 0.4618
-mAOE: 0.4949
-mAVE: 0.2822
-mAAE: 0.4032
-NDS: 0.5577
-Eval time: 3.9s
-
-Per-class results:
-+----------------------+-------+-------+-------+-------+-------+-------+
-|     Object Class     |   AP  |  ATE  |  ASE  |  AOE  |  AVE  |  AAE  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-|         car          | 0.867 | 0.170 | 0.151 | 0.072 | 0.052 | 0.069 |
-|        truck         | 0.907 | 0.155 | 0.129 | 0.022 | 0.041 | 0.000 |
-|         bus          | 0.895 | 0.228 | 0.211 | 0.018 | 0.042 | 0.843 |
-|       trailer        | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-| construction_vehicle | 0.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
-|      pedestrian      | 0.686 | 0.386 | 0.249 | 0.590 | 0.051 | 0.313 |
-|      motorcycle      | 0.804 | 0.238 | 0.292 | 0.580 | 0.051 | 0.000 |
-|       bicycle        | 0.303 | 0.246 | 0.235 | 0.172 | 0.021 | 0.000 |
-|     traffic_cone     | 0.877 | 0.077 | 0.351 |  nan  |  nan  |  nan  |
-|       barrier        | 0.000 | 1.000 | 1.000 | 1.000 |  nan  |  nan  |
-+----------------------+-------+-------+-------+-------+-------+-------+
-####################
-{'all': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.8297, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.9177, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.9405, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.9551, 'pts_bbox_NuScenes/car_trans_err': 0.1722, 'pts_bbox_NuScenes/car_scale_err': 0.1476, 'pts_bbox_NuScenes/car_orient_err': 0.0679, 'pts_bbox_NuScenes/car_vel_err': 0.1039, 'pts_bbox_NuScenes/car_attr_err': 0.0718, 'pts_bbox_NuScenes/mATE': 0.4209, 'pts_bbox_NuScenes/mASE': 0.4512, 'pts_bbox_NuScenes/mAOE': 0.4489, 'pts_bbox_NuScenes/mAVE': 0.404, 'pts_bbox_NuScenes/mAAE': 0.3204, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.8332, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.8746, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.8939, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.9063, 'pts_bbox_NuScenes/truck_trans_err': 0.1557, 'pts_bbox_NuScenes/truck_scale_err': 0.13, 'pts_bbox_NuScenes/truck_orient_err': 0.0214, 'pts_bbox_NuScenes/truck_vel_err': 0.067, 'pts_bbox_NuScenes/truck_attr_err': 0.0208, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.992, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.992, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.992, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.992, 'pts_bbox_NuScenes/bus_trans_err': 0.1976, 'pts_bbox_NuScenes/bus_scale_err': 0.1238, 'pts_bbox_NuScenes/bus_orient_err': 0.0251, 'pts_bbox_NuScenes/bus_vel_err': 0.5937, 'pts_bbox_NuScenes/bus_attr_err': 0.3421, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.6766, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.8076, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.8636, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.8903, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.2402, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.2917, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.5982, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.0529, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.6328, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.6453, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.6453, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.6453, 'pts_bbox_NuScenes/bicycle_trans_err': 0.2087, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2314, 'pts_bbox_NuScenes/bicycle_orient_err': 0.0794, 'pts_bbox_NuScenes/bicycle_vel_err': 0.2465, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.8335, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.8974, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.9321, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.9523, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.157, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2362, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.2479, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.168, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.1283, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.8645, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.8807, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.8807, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.8807, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.0774, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.3515, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.5960638594647395, 'pts_bbox_NuScenes/mAP': 0.6011991256272744}, 'dynamic': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.3, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.3977, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.4158, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.4203, 'pts_bbox_NuScenes/car_trans_err': 0.2111, 'pts_bbox_NuScenes/car_scale_err': 0.1029, 'pts_bbox_NuScenes/car_orient_err': 0.029, 'pts_bbox_NuScenes/car_vel_err': 0.7001, 'pts_bbox_NuScenes/car_attr_err': 0.0077, 'pts_bbox_NuScenes/mATE': 0.6375, 'pts_bbox_NuScenes/mASE': 0.5938, 'pts_bbox_NuScenes/mAOE': 0.4684, 'pts_bbox_NuScenes/mAVE': 0.8153, 'pts_bbox_NuScenes/mAAE': 0.3797, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.0011, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.041, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.144, 'pts_bbox_NuScenes/truck_trans_err': 0.7126, 'pts_bbox_NuScenes/truck_scale_err': 0.2891, 'pts_bbox_NuScenes/truck_orient_err': 0.0439, 'pts_bbox_NuScenes/truck_vel_err': 1.4193, 'pts_bbox_NuScenes/truck_attr_err': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.9444, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.9444, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.9444, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.9444, 'pts_bbox_NuScenes/bus_trans_err': 0.1758, 'pts_bbox_NuScenes/bus_scale_err': 0.0902, 'pts_bbox_NuScenes/bus_orient_err': 0.028, 'pts_bbox_NuScenes/bus_vel_err': 0.8878, 'pts_bbox_NuScenes/bus_attr_err': 0.0297, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/motorcycle_trans_err': 1.0, 'pts_bbox_NuScenes/motorcycle_scale_err': 1.0, 'pts_bbox_NuScenes/motorcycle_orient_err': 1.0, 'pts_bbox_NuScenes/motorcycle_vel_err': 1.0, 'pts_bbox_NuScenes/motorcycle_attr_err': 1.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.9, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.9, 'pts_bbox_NuScenes/bicycle_trans_err': 0.1659, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2251, 'pts_bbox_NuScenes/bicycle_orient_err': 0.0137, 'pts_bbox_NuScenes/bicycle_vel_err': 0.312, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.8521, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.8621, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.8701, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.8803, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.1098, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2312, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.1007, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.2031, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/traffic_cone_trans_err': 1.0, 'pts_bbox_NuScenes/traffic_cone_scale_err': 1.0, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.3675604177787111, 'pts_bbox_NuScenes/mAP': 0.3140575738696122}, 'static': {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.7943, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.8698, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.8922, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.9133, 'pts_bbox_NuScenes/car_trans_err': 0.17, 'pts_bbox_NuScenes/car_scale_err': 0.1508, 'pts_bbox_NuScenes/car_orient_err': 0.0724, 'pts_bbox_NuScenes/car_vel_err': 0.0518, 'pts_bbox_NuScenes/car_attr_err': 0.0689, 'pts_bbox_NuScenes/mATE': 0.45, 'pts_bbox_NuScenes/mASE': 0.4618, 'pts_bbox_NuScenes/mAOE': 0.4949, 'pts_bbox_NuScenes/mAVE': 0.2822, 'pts_bbox_NuScenes/mAAE': 0.4032, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.8651, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.9134, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.9251, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.9251, 'pts_bbox_NuScenes/truck_trans_err': 0.155, 'pts_bbox_NuScenes/truck_scale_err': 0.1293, 'pts_bbox_NuScenes/truck_orient_err': 0.0216, 'pts_bbox_NuScenes/truck_vel_err': 0.0406, 'pts_bbox_NuScenes/truck_attr_err': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.8947, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.8947, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.8947, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.8947, 'pts_bbox_NuScenes/bus_trans_err': 0.2277, 'pts_bbox_NuScenes/bus_scale_err': 0.2111, 'pts_bbox_NuScenes/bus_orient_err': 0.0175, 'pts_bbox_NuScenes/bus_vel_err': 0.0422, 'pts_bbox_NuScenes/bus_attr_err': 0.8431, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.672, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.7993, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.8589, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.8853, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.2381, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.2916, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.5804, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.0505, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.294, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.3057, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.3057, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.3057, 'pts_bbox_NuScenes/bicycle_trans_err': 0.2461, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2349, 'pts_bbox_NuScenes/bicycle_orient_err': 0.1718, 'pts_bbox_NuScenes/bicycle_vel_err': 0.0209, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.4953, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.6244, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.773, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.8532, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.3858, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2492, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.5903, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.0513, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.3132, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.8645, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.8807, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.8807, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.8807, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.0774, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.3515, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.5577439173913241, 'pts_bbox_NuScenes/mAP': 0.5338983764799201}}
-
-Evaluation results: outputs/eval/lidar_0_mini/results
-    -> código 0
-=== [10:50:32] metricas
-/content/AsyncBEV/outputs/eval/lidar_10_mini/results/pts_bbox/metrics_summary_static.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.7147320527905574,
-      "1.0": 0.8240017928269877,
-      "2.0": 0.8593229141367997,
-      "4.0": 0.8903594465166663
-    },
-    "truck": {
-      "0.5": 0.8738010339282334,
-      "1.0": 0.9102671484513316,
-      "2.0": 0.9282491171765909,
-      "4.0": 0.9282491171765909
-    },
-    "bus": {
-      "0.5": 0.9901795735129072,
-      "1.0": 0.9901795735129072,
-      "2.0": 0.9901795735129072,
-      "4.0": 0.9901795735129072
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-   
-/content/AsyncBEV/outputs/eval/lidar_10_mini/results/pts_bbox/metrics_summary_dynamic.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.16755915260681153,
-      "1.0": 0.3329634739543069,
-      "2.0": 0.375271062915996,
-      "4.0": 0.38224014548762686
-    },
-    "truck": {
-      "0.5": 0.0011405055849500292,
-      "1.0": 0.025838918283362725,
-      "2.0": 0.08693812463256906,
-      "4.0": 0.17248093881427212
-    },
-    "bus": {
-      "0.5": 0.38001617749867606,
-      "1.0": 0.9966329966329969,
-      "2.0": 0.9966329966329969,
-      "4.0": 0.9966329966329969
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestria
-/content/AsyncBEV/outputs/eval/lidar_10_mini/results/pts_bbox/metrics_summary_all.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.7294030329124069,
-      "1.0": 0.8653527482284933,
-      "2.0": 0.9083487020669101,
-      "4.0": 0.934226249991426
-    },
-    "truck": {
-      "0.5": 0.8527077786948578,
-      "1.0": 0.8834864237908534,
-      "2.0": 0.9056268110798562,
-      "4.0": 0.9130055558326056
-    },
-    "bus": {
-      "0.5": 0.4997897781361352,
-      "1.0": 0.9929453262786597,
-      "2.0": 0.9929453262786597,
-      "4.0": 0.9929453262786597
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-    
-/content/AsyncBEV/outputs/eval/lidar_0_mini/results/pts_bbox/metrics_summary_static.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.7942919461094226,
-      "1.0": 0.8698012689066439,
-      "2.0": 0.8922314073441211,
-      "4.0": 0.9133132079728223
-    },
-    "truck": {
-      "0.5": 0.8651279276782492,
-      "1.0": 0.9134342245894891,
-      "2.0": 0.9250539271678428,
-      "4.0": 0.9250539271678428
-    },
-    "bus": {
-      "0.5": 0.8947237164413092,
-      "1.0": 0.8947237164413092,
-      "2.0": 0.8947237164413092,
-      "4.0": 0.8947237164413092
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-   
-/content/AsyncBEV/outputs/eval/lidar_0_mini/results/pts_bbox/metrics_summary_dynamic.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.3000402500506862,
-      "1.0": 0.3976977149646051,
-      "2.0": 0.4158024479997978,
-      "4.0": 0.4202556147133365
-    },
-    "truck": {
-      "0.5": 0.0,
-      "1.0": 0.0011405055849500292,
-      "2.0": 0.04096649029982363,
-      "4.0": 0.14396649029982364
-    },
-    "bus": {
-      "0.5": 0.9444444444444446,
-      "1.0": 0.9444444444444446,
-      "2.0": 0.9444444444444446,
-      "4.0": 0.9444444444444446
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-      "0.5": 
-/content/AsyncBEV/outputs/eval/lidar_0_mini/results/pts_bbox/metrics_summary_all.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.829659349417327,
-      "1.0": 0.9176602421049969,
-      "2.0": 0.9405053117730213,
-      "4.0": 0.9551311850551601
-    },
-    "truck": {
-      "0.5": 0.8332019599136136,
-      "1.0": 0.8746480928636718,
-      "2.0": 0.8939027113196603,
-      "4.0": 0.9062924786228198
-    },
-    "bus": {
-      "0.5": 0.9920350457984868,
-      "1.0": 0.9920350457984868,
-      "2.0": 0.9920350457984868,
-      "4.0": 0.9920350457984868
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-    
-/content/AsyncBEV/outputs/eval/lidar_5_mini/results/pts_bbox/metrics_summary_static.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.7377814519948365,
-      "1.0": 0.8380930515775435,
-      "2.0": 0.8718812121171504,
-      "4.0": 0.8984196927514491
-    },
-    "truck": {
-      "0.5": 0.8427133609356358,
-      "1.0": 0.9194116479965828,
-      "2.0": 0.9282270151800437,
-      "4.0": 0.9282270151800437
-    },
-    "bus": {
-      "0.5": 0.9896384479717816,
-      "1.0": 0.9896384479717816,
-      "2.0": 0.9896384479717816,
-      "4.0": 0.9896384479717816
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-   
-/content/AsyncBEV/outputs/eval/lidar_5_mini/results/pts_bbox/metrics_summary_dynamic.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.23050933168928234,
-      "1.0": 0.3550816078693491,
-      "2.0": 0.3805805876899434,
-      "4.0": 0.3855613598788374
-    },
-    "truck": {
-      "0.5": 0.0,
-      "1.0": 0.022559428709755507,
-      "2.0": 0.022559428709755507,
-      "4.0": 0.07399201161946259
-    },
-    "bus": {
-      "0.5": 0.9966329966329969,
-      "1.0": 0.9966329966329969,
-      "2.0": 0.9966329966329969,
-      "4.0": 0.9966329966329969
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-      "0.5":
-/content/AsyncBEV/outputs/eval/lidar_5_mini/results/pts_bbox/metrics_summary_all.json
-{
-  "label_aps": {
-    "car": {
-      "0.5": 0.7653859643463733,
-      "1.0": 0.8847250857568585,
-      "2.0": 0.9215326221795594,
-      "4.0": 0.9431405674337078
-    },
-    "truck": {
-      "0.5": 0.8091839785391493,
-      "1.0": 0.8851457468114412,
-      "2.0": 0.8938325589971652,
-      "4.0": 0.9014387405529461
-    },
-    "bus": {
-      "0.5": 0.9922319323068389,
-      "1.0": 0.9922319323068389,
-      "2.0": 0.9922319323068389,
-      "4.0": 0.9922319323068389
-    },
-    "trailer": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "construction_vehicle": {
-      "0.5": 0.0,
-      "1.0": 0.0,
-      "2.0": 0.0,
-      "4.0": 0.0
-    },
-    "pedestrian": {
-   
-    -> código 0
-=== [10:50:32] copiar resultados
-    -> código 0
