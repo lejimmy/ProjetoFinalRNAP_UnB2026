@@ -1,0 +1,37 @@
+  warnings.warn(
+load checkpoint from local path: checkpoints/AsyncBEV/cmt_asyncbev_lidar_epoch12.pth
+
+== padrao
+pts_voxel_encoder    pesos={} | fp16_enabled(True/False)={False: 1}
+pts_middle_encoder   pesos={'float32': 63} | fp16_enabled(True/False)={False: 1}
+pts_backbone         pesos={'float32': 36} | fp16_enabled(True/False)={}
+pts_neck             pesos={'float32': 6} | fp16_enabled(True/False)={False: 1}
+pts_bbox_head        pesos={'float32': 257} | fp16_enabled(True/False)={False: 2, True: 6}
+img_backbone         pesos={'float32': 329} | fp16_enabled(True/False)={False: 1}
+img_neck             pesos={'float32': 6} | fp16_enabled(True/False)={False: 1}
+grid_mask            pesos={} | fp16_enabled(True/False)={}
+pts_voxel_layer      pesos={} | fp16_enabled(True/False)={}
+load checkpoint from local path: checkpoints/AsyncBEV/cmt_asyncbev_lidar_epoch12.pth
+
+== fp16A
+pts_voxel_encoder    pesos={} | fp16_enabled(True/False)={True: 1}
+pts_middle_encoder   pesos={'float32': 63} | fp16_enabled(True/False)={True: 1}
+pts_backbone         pesos={'float32': 36} | fp16_enabled(True/False)={}
+pts_neck             pesos={'float32': 6} | fp16_enabled(True/False)={True: 1}
+pts_bbox_head        pesos={'float32': 257} | fp16_enabled(True/False)={True: 8}
+img_backbone         pesos={'float32': 329} | fp16_enabled(True/False)={True: 1}
+img_neck             pesos={'float32': 6} | fp16_enabled(True/False)={True: 1}
+grid_mask            pesos={} | fp16_enabled(True/False)={}
+pts_voxel_layer      pesos={} | fp16_enabled(True/False)={}
+load checkpoint from local path: checkpoints/AsyncBEV/cmt_asyncbev_lidar_epoch12.pth
+
+== fp16B
+pts_voxel_encoder    pesos={} | fp16_enabled(True/False)={False: 1}
+pts_middle_encoder   pesos={'float32': 63} | fp16_enabled(True/False)={False: 1}
+pts_backbone         pesos={'float32': 36} | fp16_enabled(True/False)={}
+pts_neck             pesos={'float32': 6} | fp16_enabled(True/False)={True: 1}
+pts_bbox_head        pesos={'float32': 257} | fp16_enabled(True/False)={False: 1, True: 7}
+img_backbone         pesos={'float32': 329} | fp16_enabled(True/False)={True: 1}
+img_neck             pesos={'float32': 6} | fp16_enabled(True/False)={True: 1}
+grid_mask            pesos={} | fp16_enabled(True/False)={}
+pts_voxel_layer      pesos={} | fp16_enabled(True/False)={}
